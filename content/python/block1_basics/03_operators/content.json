@@ -1,0 +1,58 @@
+{
+  "title": "Операторы",
+  "order": 3,
+  "questions": [
+    {
+      "type": "output",
+      "text": "Что выведет код?\n\nprint(7 % 3)",
+      "correct": "1",
+      "explanation": "% даёт остаток от деления: 7 = 2*3 + 1, остаток 1."
+    },
+    {
+      "type": "output",
+      "text": "Что выведет код?\n\nprint(7 // 2)",
+      "correct": "3",
+      "explanation": "// — целочисленное деление: 7/2 = 3.5, дробь отбрасывается → 3."
+    },
+    {
+      "type": "mcq",
+      "text": "Какой оператор проверяет равенство двух значений?",
+      "options": ["=", "==", "!=", ">="],
+      "correct": 1,
+      "explanation": "== сравнивает. Одиночный = — это присваивание."
+    },
+    {
+      "type": "truefalse",
+      "text": "Выражение (5 > 3) and (2 > 4) равно True.",
+      "correct": false,
+      "explanation": "and требует, чтобы ОБА условия были истинны. 2 > 4 ложно, значит всё выражение False."
+    },
+    {
+      "type": "output",
+      "text": "Что выведет код?\n\nscore = 10\nscore += 5\nprint(score)",
+      "correct": "15",
+      "explanation": "score += 5 это то же самое, что score = score + 5 → 15."
+    },
+    {
+      "type": "mcq",
+      "text": "Как проверить, что число x чётное?",
+      "options": ["x / 2 == 0", "x % 2 == 0", "x // 2 == 0", "x ** 2 == 0"],
+      "correct": 1,
+      "explanation": "Чётное число делится на 2 без остатка, значит x % 2 == 0."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Выведи остаток от деления 17 на 5.",
+      "starter_code": "# используй оператор %\n",
+      "expected_output": "2",
+      "hint": "print(17 % 5)"
+    },
+    {
+      "prompt": "Даны a = 6 и b = 4. Выведи True, если a больше b, иначе False. Просто выведи результат сравнения.",
+      "starter_code": "a = 6\nb = 4\n# выведи результат сравнения a > b\n",
+      "expected_output": "True",
+      "hint": "print(a > b) — сравнение само возвращает True/False"
+    }
+  ]
+}

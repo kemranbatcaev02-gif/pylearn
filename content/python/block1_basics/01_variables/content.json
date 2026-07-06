@@ -1,0 +1,58 @@
+{
+  "title": "Переменные и типы данных",
+  "order": 1,
+  "questions": [
+    {
+      "type": "mcq",
+      "text": "Какой тип данных у значения 1.80?",
+      "options": ["int", "float", "str", "bool"],
+      "correct": 1,
+      "explanation": "Число с точкой — это float (число с плавающей точкой)."
+    },
+    {
+      "type": "mcq",
+      "text": "Какое имя переменной корректное?",
+      "options": ["2score", "user name", "user_name", "class"],
+      "correct": 2,
+      "explanation": "Имя не может начинаться с цифры и содержать пробел. user_name — правильный вариант в snake_case."
+    },
+    {
+      "type": "output",
+      "text": "Что выведет код?\n\nx = 7\nx = x + 3\nprint(x)",
+      "correct": "10",
+      "explanation": "Сначала x = 7, потом x перезаписывается на 7 + 3 = 10."
+    },
+    {
+      "type": "truefalse",
+      "text": "Переменные age и Age — это одна и та же переменная.",
+      "correct": false,
+      "explanation": "Python чувствителен к регистру: age и Age — разные переменные."
+    },
+    {
+      "type": "mcq",
+      "text": "Что делает знак = в строке score = 10?",
+      "options": [
+        "Сравнивает score и 10",
+        "Присваивает переменной score значение 10",
+        "Проверяет, равны ли они",
+        "Выводит 10 на экран"
+      ],
+      "correct": 1,
+      "explanation": "Одиночный = — это присваивание. Сравнение — это ==."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Создай переменную name со своим именем и выведи её на экран через print().",
+      "starter_code": "name = \"\"\nprint(name)",
+      "expected_output": "<<name>>",
+      "hint": "Впиши то же имя, что вводил на старте: name = \"<<name>>\""
+    },
+    {
+      "prompt": "Даны две переменные a = 8 и b = 5. Посчитай их сумму, сохрани в переменную total и выведи её.",
+      "starter_code": "a = 8\nb = 5\n# посчитай сумму в total и выведи\n",
+      "expected_output": "13",
+      "hint": "total = a + b, затем print(total)"
+    }
+  ]
+}
